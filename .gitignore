@@ -17,3 +17,20 @@ captures
 !*.xcworkspace/contents.xcworkspacedata
 **/xcshareddata/WorkspaceSettings.xcsettings
 node_modules/
+
+# Secrets and signing
+.env
+*.jks
+*.keystore
+keystore.properties
+
+# Logs and crash dumps
+*.log
+hs_err_pid*
+
+# Local databases from desktop testing
+*.db
+*.sqlite
+
+AGENTS_MEMORY.md
+AGENTS.local.md
